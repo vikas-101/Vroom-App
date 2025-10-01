@@ -1,18 +1,6 @@
-# JavaFX and Maven
-target/
-.idea/
-*.iml
-*.class
-
-# Firebase Service Account Key (CRITICAL: DO NOT COMMIT TO PUBLIC REPOS)
-vroom-fe1ce-firebase-adminsdk-6zynu-7f3bee5e69.json
-
-# Local PDF Invoices
-src/main/resources/invoices/*.pdf
-
-# Operating System files
-.DS_Store
-Thumbs.db
-
-# Binary files (if any are generated and not meant for repo)
-*.class
+Vroom/firebasedemo/target/classes/vroom-fe1ce-firebase-adminsdk-6zynu-7f3bee5e69.json
+Vroom/firebasedemo/src/main/java/com/c2w/TwilioService.java# Ignore Firebase admin SDK JSON key 
+Vroom/firebasedemo/src/main/resources/vroom-fe1ce-firebase-adminsdk-6zynu-7f3bee5e69.json 
+ 
+# Ignore compiled Java classes folder 
+Vroom/firebasedemo/target/classes/ 
