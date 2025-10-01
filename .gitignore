@@ -1,0 +1,18 @@
+# JavaFX and Maven
+target/
+.idea/
+*.iml
+*.class
+
+# Firebase Service Account Key (CRITICAL: DO NOT COMMIT TO PUBLIC REPOS)
+vroom-fe1ce-firebase-adminsdk-6zynu-7f3bee5e69.json
+
+# Local PDF Invoices
+src/main/resources/invoices/*.pdf
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Binary files (if any are generated and not meant for repo)
+*.class
